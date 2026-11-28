@@ -1,7 +1,0 @@
-algorithm,operation,march,opt,instructions_median,instructions_min,instructions_max,stack_bytes_max,heap_peak_bytes,code_text_bytes,code_data_bytes,runs,status,native_match,source
-SLH-DSA-SHA2-128f,keypair,rv32im,O2,23177510,23177510,23177510,3804,416,52347,0,2,PASS,True,slhdsa-c
-SLH-DSA-SHA2-128f,sign,rv32im,O2,542333208,542297110,542369306,4620,416,52347,0,2,PASS,True,slhdsa-c
-SLH-DSA-SHA2-128f,verify,rv32im,O2,32652428,32202319,33102537,3964,416,52347,0,2,PASS,True,slhdsa-c
-SLH-DSA-SHAKE-128f,keypair,rv32im,O2,106362236,106362236,106362236,3520,416,52347,0,2,PASS,True,slhdsa-c
-SLH-DSA-SHAKE-128f,sign,rv32im,O2,2487524381,2486646739,2488402024,4336,416,52347,0,2,PASS,True,slhdsa-c
-SLH-DSA-SHAKE-128f,verify,rv32im,O2,150876407,150700795,151052020,3664,416,52347,0,2,PASS,True,slhdsa-c

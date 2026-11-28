@@ -1,0 +1,73 @@
+self-test: planted one-bit error CAUGHT by the differential check
+rvpqc: exact instruction counts (QEMU -icount)
+  date (UTC): 2026-10-06 15:59
+  RISC-V compiler: riscv64-unknown-elf-gcc () 10.2.0
+  QEMU: QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)
+  host compiler (differential check): cc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+  host: Linux x86_64
+  PQClean commit: 0586a82
+  slhdsa-c commit: 174c02e
+  configurations: rv32im -O2
+  extra compiler flags: none
+  runs per operation: ML-KEM/ML-DSA 5, SLH-DSA 2
+
+== rv32im -O2
+ML-KEM-512           PASS  (identical to native build; code 22,596 B; 8s)
+    keypair         993,991 instructions  (min 993,895, max 994,048)   stack 6,024 B
+    encaps        1,065,278 instructions  (min 1,065,182, max 1,065,335)   stack 8,664 B
+    decaps        1,231,866 instructions  (min 1,231,770, max 1,231,923)   stack 9,416 B
+ML-KEM-768           PASS  (identical to native build; code 22,852 B; 8s)
+    keypair       1,609,822 instructions  (min 1,609,496, max 1,609,823)   stack 10,152 B
+    encaps        1,758,102 instructions  (min 1,757,776, max 1,758,103)   stack 13,288 B
+    decaps        1,978,703 instructions  (min 1,978,377, max 1,978,704)   stack 14,376 B
+ML-KEM-1024          PASS  (identical to native build; code 23,500 B; 9s)
+    keypair       2,528,442 instructions  (min 2,527,805, max 2,554,221)   stack 15,288 B
+    encaps        2,706,733 instructions  (min 2,706,096, max 2,732,512)   stack 18,904 B
+    decaps        2,988,020 instructions  (min 2,987,383, max 3,013,799)   stack 20,472 B
+ML-DSA-44            PASS  (identical to native build; code 30,096 B; 9s)
+    keypair       3,512,594 instructions  (min 3,460,315, max 3,564,698)   stack 38,184 B
+    sign          7,053,556 instructions  (min 5,088,036, max 8,478,621)   stack 51,640 B
+    verify        3,620,061 instructions  (min 3,620,039, max 3,620,163)   stack 35,880 B
+ML-DSA-65            PASS  (identical to native build; code 29,708 B; 9s)
+    keypair       6,186,970 instructions  (min 6,186,770, max 6,187,317)   stack 60,712 B
+    sign         17,775,862 instructions  (min 8,065,917, max 34,577,697)   stack 79,288 B
+    verify        6,123,239 instructions  (min 6,123,162, max 6,123,321)   stack 57,432 B
+ML-DSA-87            PASS  (identical to native build; code 29,848 B; 9s)
+    keypair      10,534,199 instructions  (min 10,482,129, max 10,586,443)   stack 97,560 B
+    sign         13,197,544 instructions  (min 13,197,420, max 27,630,745)   stack 122,280 B
+    verify       10,531,645 instructions  (min 10,531,387, max 10,531,923)   stack 92,520 B
+SLH-DSA-SHA2-128f    PASS  (identical to native build; code 52,347 B; 10s)
+    keypair      23,177,509 instructions   stack 3,804 B
+    sign        542,333,207 instructions  (min 542,297,109, max 542,369,305)   stack 4,620 B
+    verify       32,652,426 instructions  (min 32,202,317, max 33,102,535)   stack 3,964 B
+SLH-DSA-SHAKE-128f   PASS  (identical to native build; code 52,347 B; 12s)
+    keypair     106,362,235 instructions   stack 3,520 B
+    sign      2,487,524,380 instructions  (min 2,486,646,738, max 2,488,402,023)   stack 4,336 B
+    verify      150,876,406 instructions  (min 150,700,793, max 151,052,018)   stack 3,664 B
+
+wrote /rvpqc/results/results.json, results.csv, results.md
+rvpqc: exact instruction counts (QEMU -icount)
+  date (UTC): 2026-10-06 16:01
+  RISC-V compiler: riscv64-unknown-elf-gcc () 10.2.0
+  QEMU: QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)
+  host compiler (differential check): cc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+  host: Linux x86_64
+  PQClean commit: 0586a82
+  slhdsa-c commit: 174c02e
+  configurations: rv32im -O2, rv32im -Os
+  extra compiler flags: -fno-schedule-insns
+  runs per operation: ML-KEM/ML-DSA 5, SLH-DSA 2
+
+== rv32im -O2
+ML-KEM-768           PASS  (identical to native build; code 19,572 B; 10s)
+    keypair       1,148,579 instructions  (min 1,148,233, max 1,148,581)   stack 10,052 B
+    encaps        1,296,149 instructions  (min 1,295,803, max 1,296,151)   stack 13,188 B
+    decaps        1,516,679 instructions  (min 1,516,333, max 1,516,681)   stack 14,276 B
+
+== rv32im -Os
+ML-KEM-768           PASS  (identical to native build; code 17,000 B; 7s)
+    keypair       1,263,999 instructions  (min 1,263,631, max 1,263,999)   stack 10,084 B
+    encaps        1,415,668 instructions  (min 1,415,300, max 1,415,668)   stack 13,236 B
+    decaps        1,646,338 instructions  (min 1,645,970, max 1,646,338)   stack 14,308 B
+
+wrote /rvpqc/results/results.json, results.csv, results.md

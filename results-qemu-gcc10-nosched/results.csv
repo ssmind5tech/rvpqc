@@ -1,0 +1,7 @@
+algorithm,operation,march,opt,instructions_median,instructions_min,instructions_max,stack_bytes_max,heap_peak_bytes,code_text_bytes,code_data_bytes,runs,status,native_match,source
+ML-KEM-768,keypair,rv32im,O2,1149046,1148700,1149096,10052,416,19572,0,5,PASS,True,PQClean
+ML-KEM-768,encaps,rv32im,O2,1296646,1296300,1296648,13188,416,19572,0,5,PASS,True,PQClean
+ML-KEM-768,decaps,rv32im,O2,1517207,1516861,1517209,14276,416,19572,0,5,PASS,True,PQClean
+ML-DSA-44,keypair,rv32im,O2,2440374,2408758,2471936,38072,416,26824,0,5,PASS,True,PQClean
+ML-DSA-44,sign,rv32im,O2,5628252,3951435,6764616,51528,416,26824,0,5,PASS,True,PQClean
+ML-DSA-44,verify,rv32im,O2,2597907,2597885,2598013,35768,416,26824,0,5,PASS,True,PQClean

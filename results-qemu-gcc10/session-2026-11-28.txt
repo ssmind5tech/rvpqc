@@ -1,0 +1,55 @@
+rvpqc: exact instruction counts (QEMU -icount)
+  date (UTC): 2026-11-28 19:12
+  RISC-V compiler: riscv64-unknown-elf-gcc () 10.2.0
+  QEMU: QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)
+  host compiler (differential check): cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+  host: Linux x86_64
+  PQClean commit: 0586a82
+  slhdsa-c commit: 174c02e
+  configurations: rv32im -O2
+  extra compiler flags: none
+  runs per operation: ML-KEM/ML-DSA 5, SLH-DSA 2
+
+== rv32im -O2
+ML-KEM-512           PASS  (identical to native build; code 22,596 B; 6s)
+    keypair         994,260 instructions  (min 994,160, max 994,313)   stack 6,024 B
+    encaps        1,065,575 instructions  (min 1,065,479, max 1,065,632)   stack 8,664 B
+    decaps        1,232,197 instructions  (min 1,232,101, max 1,232,254)   stack 9,416 B
+    heap peak 416 B
+ML-KEM-768           PASS  (identical to native build; code 22,852 B; 6s)
+    keypair       1,610,319 instructions  (min 1,609,993, max 1,610,367)   stack 10,152 B
+    encaps        1,758,631 instructions  (min 1,758,305, max 1,758,632)   stack 13,288 B
+    decaps        1,979,265 instructions  (min 1,978,939, max 1,979,266)   stack 14,376 B
+    heap peak 416 B
+ML-KEM-1024          PASS  (identical to native build; code 23,500 B; 6s)
+    keypair       2,529,236 instructions  (min 2,528,646, max 2,555,015)   stack 15,288 B
+    encaps        2,707,559 instructions  (min 2,706,922, max 2,733,338)   stack 18,904 B
+    decaps        2,988,879 instructions  (min 2,988,242, max 3,014,658)   stack 20,472 B
+    heap peak 416 B
+ML-DSA-44            PASS  (identical to native build; code 30,096 B; 7s)
+    keypair       3,513,453 instructions  (min 3,461,174, max 3,565,604)   stack 38,184 B
+    sign          7,054,547 instructions  (min 5,088,829, max 8,479,810)   stack 51,640 B
+    verify        3,620,721 instructions  (min 3,620,699, max 3,620,823)   stack 35,880 B
+    heap peak 416 B
+ML-DSA-65            PASS  (identical to native build; code 29,708 B; 6s)
+    keypair       6,188,437 instructions  (min 6,188,190, max 6,188,737)   stack 60,712 B
+    sign         17,778,074 instructions  (min 8,067,205, max 34,581,526)   stack 79,288 B
+    verify        6,124,361 instructions  (min 6,124,284, max 6,124,443)   stack 57,432 B
+    heap peak 416 B
+ML-DSA-87            PASS  (identical to native build; code 29,848 B; 6s)
+    keypair      10,536,609 instructions  (min 10,484,539, max 10,588,853)   stack 97,560 B
+    sign         13,199,756 instructions  (min 13,199,632, max 27,634,145)   stack 122,280 B
+    verify       10,533,625 instructions  (min 10,533,367, max 10,533,903)   stack 92,520 B
+    heap peak 416 B
+SLH-DSA-SHA2-128f    PASS  (identical to native build; code 52,347 B; 8s)
+    keypair      23,177,510 instructions   stack 3,804 B
+    sign        542,333,208 instructions  (min 542,297,110, max 542,369,306)   stack 4,620 B
+    verify       32,652,428 instructions  (min 32,202,319, max 33,102,537)   stack 3,964 B
+    heap peak 416 B
+SLH-DSA-SHAKE-128f   PASS  (identical to native build; code 52,347 B; 12s)
+    keypair     106,362,236 instructions   stack 3,520 B
+    sign      2,487,524,382 instructions  (min 2,486,646,739, max 2,488,402,024)   stack 4,336 B
+    verify      150,876,408 instructions  (min 150,700,795, max 151,052,020)   stack 3,664 B
+    heap peak 416 B
+
+wrote results-qemu-gcc10/results.json, results.csv, results.md

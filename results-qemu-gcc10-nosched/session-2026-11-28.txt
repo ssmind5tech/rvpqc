@@ -1,0 +1,25 @@
+rvpqc: exact instruction counts (QEMU -icount)
+  date (UTC): 2026-11-28 18:55
+  RISC-V compiler: riscv64-unknown-elf-gcc () 10.2.0
+  QEMU: QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)
+  host compiler (differential check): cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+  host: Linux x86_64
+  PQClean commit: 0586a82
+  slhdsa-c commit: 4745143
+  configurations: rv32im -O2
+  extra compiler flags: -fno-schedule-insns
+  runs per operation: ML-KEM/ML-DSA 5, SLH-DSA 2
+
+== rv32im -O2
+ML-KEM-768           PASS  (identical to native build; code 19,572 B; 7s)
+    keypair       1,149,046 instructions  (min 1,148,700, max 1,149,096)   stack 10,052 B
+    encaps        1,296,646 instructions  (min 1,296,300, max 1,296,648)   stack 13,188 B
+    decaps        1,517,207 instructions  (min 1,516,861, max 1,517,209)   stack 14,276 B
+    heap peak 416 B
+ML-DSA-44            PASS  (identical to native build; code 26,824 B; 8s)
+    keypair       2,440,374 instructions  (min 2,408,758, max 2,471,936)   stack 38,072 B
+    sign          5,628,252 instructions  (min 3,951,435, max 6,764,616)   stack 51,528 B
+    verify        2,597,907 instructions  (min 2,597,885, max 2,598,013)   stack 35,768 B
+    heap peak 416 B
+
+wrote results-qemu-gcc10-nosched/results.json, results.csv, results.md

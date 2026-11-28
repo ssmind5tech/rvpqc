@@ -1,0 +1,1 @@
+self-test: planted one-bit error CAUGHT by the differential check

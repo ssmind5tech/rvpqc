@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use rvpqc or its results, please cite the paper below."
+title: "rvpqc: post-quantum cryptography performance lab for RISC-V"
+authors:
+  - family-names: Sunkara
+    given-names: Sivaram Prasad
+    affiliation: "SSMIND5 Technologies Pvt Ltd"
+repository-code: "https://github.com/ssmind5tech/rvpqc"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Post-Quantum Cryptography on the VEGA ET1031: Verified Cycle Counts for ML-KEM, ML-DSA and SLH-DSA on an Indian RISC-V Microcontroller"
+  authors:
+    - family-names: Sunkara
+      given-names: Sivaram Prasad
+      affiliation: "SSMIND5 Technologies Pvt Ltd"
+  year: 2026
+  doi: "10.5281/zenodo.24714235"
+  url: "https://doi.org/10.5281/zenodo.24714235"
+  publisher:
+    name: Zenodo

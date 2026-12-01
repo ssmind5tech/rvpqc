@@ -1,5 +1,9 @@
 # rvpqc: post-quantum cryptography performance lab for RISC-V
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24714234.svg)](https://doi.org/10.5281/zenodo.24714234)
+
+**Paper:** [Post-Quantum Cryptography on the VEGA ET1031](https://doi.org/10.5281/zenodo.24714235) (preprint, 2026), which reports the measurements below in full.
+
 `rvpqc` measures how the three finalized NIST post-quantum standards perform on small RISC-V
 processors: ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205). It
 answers the question device and chip makers ask first: **can ML-KEM and ML-DSA run on our
@@ -209,6 +213,25 @@ for both variants.
 - Real-board timing: C-DAC ARIES is supported (`--board aries`); more RISC-V development boards next.
 - Cycle-accurate measurement through RTL simulation of open cores.
 - Optimized implementations alongside the portable ones, and custom acceleration instructions.
+
+## How to cite
+
+If you use rvpqc or its results, please cite the paper:
+
+> Sivaram Prasad Sunkara. *Post-Quantum Cryptography on the VEGA ET1031: Verified Cycle Counts for ML-KEM, ML-DSA and SLH-DSA on an Indian RISC-V Microcontroller.* Preprint, Zenodo, 2026. https://doi.org/10.5281/zenodo.24714235
+
+```bibtex
+@misc{sunkara2026vega,
+  author    = {Sunkara, Sivaram Prasad},
+  title     = {Post-Quantum Cryptography on the {VEGA} {ET1031}: Verified Cycle Counts
+               for {ML-KEM}, {ML-DSA} and {SLH-DSA} on an Indian {RISC-V} Microcontroller},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.24714235},
+  url       = {https://doi.org/10.5281/zenodo.24714235}
+}
+```
 
 ## Related project
 
